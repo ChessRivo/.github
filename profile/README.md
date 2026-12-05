@@ -1,42 +1,81 @@
 
-# ChessRivo ♟️
+<div align="center">
 
-### Play • Learn • Improve
+# ♟️ ChessRivo
 
-**ChessRivo** is an independent online chess platform for players around the world.
+### PLAY • LEARN • IMPROVE • COMPETE
 
-Play real-time chess, improve with interactive lessons and puzzles, join tournaments, compete in global rankings and analyze your completed games with Stockfish.
+**Your Game. Your Community. Your Chess.**
 
-## ChessRivo features
+An independent online chess platform built for players around the world.
 
-- ♟️ Real-time online chess
-- 🎯 Rating-based matchmaking
-- 🤖 Play against AI
-- 🎓 Interactive chess lessons
-- 🧩 Chess puzzles
-- 🏆 Online tournaments
-- 🌍 Global player rankings
-- 📊 Stockfish-powered post-game analysis
-- 👤 Public player profiles
-- 🧠 Personal Coach recommendations
+[![Play Chess](https://img.shields.io/badge/PLAY_NOW-ChessRivo-007BFF?style=for-the-badge)](https://chessrivo.com)
 
-## Official website
+[![Website](https://img.shields.io/badge/Website-ChessRivo-blue?style=flat-square)](https://chessrivo.com)
+[![YouTube](https://img.shields.io/badge/YouTube-ChessRivo-red?style=flat-square)](https://www.youtube.com/@ChessRivo)
+[![Instagram](https://img.shields.io/badge/Instagram-ChessRivo-purple?style=flat-square)](https://www.instagram.com/chessrivo/)
+[![Reddit](https://img.shields.io/badge/Reddit-ChessRivo-orange?style=flat-square)](https://www.reddit.com/r/ChessRivo/)
 
-🌐 **https://chessrivo.com**
-
-## Official ChessRivo profiles
-
-- YouTube: https://www.youtube.com/@ChessRivo
-- Instagram: https://www.instagram.com/chessrivo/
-- Facebook: https://www.facebook.com/ChessRivo
+</div>
 
 ---
 
-**ChessRivo** is an independent chess platform and is not affiliated with Chess.com, Lichess or FIDE.
+## 🌍 A New Home for Chess Players
+
+ChessRivo brings playing, learning, training and competition together in one platform.
+
+Whether you are discovering chess for the first time or improving your competitive skills, ChessRivo is designed to support your journey.
+
+## 🚀 Explore ChessRivo
+
+| Feature | Description |
+|---|---|
+| ♟️ Online Chess | Real-time multiplayer games |
+| 🤖 AI Opponent | Practice against artificial intelligence |
+| 🧩 Chess Puzzles | Develop your tactical skills |
+| 🎓 Chess Lessons | Learn and improve your understanding |
+| 🏆 Tournaments | Compete with other players |
+| 📊 Game Analysis | Stockfish-powered post-game analysis |
+| 🌐 Global Rankings | Track your progress |
+| 👥 Friends | Connect and challenge other players |
+| 🔔 Notifications | Stay connected with the community |
+
+## ⏱️ Choose Your Time Control
+
+**5 min • 10 min • 15 min • 30 min**
+
+## 💙 Why ChessRivo?
+
+- Free access to core chess features
+- Built for beginners and experienced players
+- Professional game analysis
+- Interactive learning and training
+- International chess community
+- Available on desktop and mobile browsers
+
+## 🤝 Join Our Community
+
+We welcome chess players, coaches, clubs, content creators and anyone passionate about chess.
+
+Help us build a growing international chess community.
+
+- 🌐 [Official Website](https://chessrivo.com)
+- 🎬 [YouTube](https://www.youtube.com/@ChessRivo)
+- 📸 [Instagram](https://www.instagram.com/chessrivo/)
+- 💬 [Reddit Community](https://www.reddit.com/r/ChessRivo/)
+- 🎮 [Discord Community](https://discord.gg/WNYDDV6gq5)
+- 📧 chessrivo@yahoo.com
+
+---
+
+<div align="center">
+
+## Your next move starts here.
+
+[![Join ChessRivo](https://img.shields.io/badge/JOIN_CHESSRIVO-PLAY_FREE-007BFF?style=for-the-badge)](https://chessrivo.com)
+
+**ChessRivo — Play. Learn. Improve. Compete.**
 
 © 2026 ChessRivo
 
-
-
-
-
+</div>
