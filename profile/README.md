@@ -1,3 +1,9 @@
+ <p align="center">
+  <a href="https://chessrivo.com">
+    <img src="https://raw.githubusercontent.com/ChessRivo/.github/main/profile/chessrivo-banner.png" alt="ChessRivo - Play, Learn, Improve, Compete" width="100%">
+  </a>
+</p>
+
 
 <div align="center">
 
